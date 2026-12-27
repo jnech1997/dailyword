@@ -1,0 +1,4 @@
+// Local.xcconfig holds DEVELOPMENT_TEAM. It is not in git.
+// To build on a device, make Config/Local.xcconfig with one line: DEVELOPMENT_TEAM = YOURTEAMID
+DEVELOPMENT_TEAM =
+#include? "Local.xcconfig"
